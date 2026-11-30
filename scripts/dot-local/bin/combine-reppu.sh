@@ -49,7 +49,7 @@ with open(input_file, "r", newline="", encoding="utf-8-sig") as infile:
     # Identify columns starting with Pukki or Rahti
     resource_columns = [
         col for col in reader.fieldnames
-        if col.startswith("Pukki") or col.startswith("Rahti")
+        if col.startswith("Pukki") or col.startswith("Rahti") or col.startswith("Satama")
     ]
 
     # Build output column list
