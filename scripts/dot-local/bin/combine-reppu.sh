@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+#
+# For a given project type, takes the CSV and does few things:
+#  - Joins the month and year into date
+#  - Adds the project type column, if provided
+#  - Keeps the fields: "Number, Title, Project.manager, State, Opening.date, Closing.date, Ending.date and Substate".
+#  - Also keeps any field that starts with: Pukki, Rahti or Satama.
+#
 
 set -e
 
