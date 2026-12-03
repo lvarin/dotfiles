@@ -51,7 +51,12 @@ zstyle ':completion:*' menu select
 # PATH
 export PATH="$HOME/.local/bin:$PATH"
 
+# Editor
 export EDITOR=nvim
+
+# SSH askpass
+export SSH_ASKPASS=/usr/lib/openssh/gnome-ssh-askpass
+export SSH_ASKPASS_REQUIRE=prefer
 
 alias ls='ls --color=always'
 alias hl='rg --passthru'

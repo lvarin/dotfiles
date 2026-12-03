@@ -101,7 +101,10 @@ exec --no-startup-id nextcloud
 exec --no-startup-id zoom
 exec --no-startup-id outlook
 exec --no-startup-id flatpak run com.github.IsmaelMartinez.teams_for_linux
-exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway XDG_SESSION_DESKTOP=sway
+
+exec systemctl --user set-environment SSH_ASKPASS=/usr/lib/openssh/gnome-ssh-askpass
+exec systemctl --user set-environment SSH_ASKPASS_REQUIRE=prefer
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway XDG_SESSION_DESKTOP=sway SSH_ASKPASS SSH_ASKPASS_REQUIRE
 
 exec_always wl-paste --type text --watch clipman store
 ### Key bindings
@@ -152,6 +155,7 @@ exec_always wl-paste --type text --watch clipman store
     for_window [app_id="zenity"] floating enable
     for_window [app_id="yad"] floating enable
     for_window [app_id="nm-openconnect-auth-dialog"] floating enable
+    for_window [app_id="gnome-ssh-askpass"] floating enable
 
     for_window [class="zoom"] move to workspace 7
     for_window [class="zoom"] floating enable
