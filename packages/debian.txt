@@ -11,6 +11,7 @@ kitty
 git
 keepassxc
 zsh
+ssh-askpass-gnome
 network-manager-applet
 mako-notifier
 wlogout
