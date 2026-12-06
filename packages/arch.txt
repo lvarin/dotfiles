@@ -9,6 +9,7 @@ awesome-terminal-fonts
 kitty
 git
 zsh
+bat
 oh-my-zsh-git
 zsh-autosuggestions
 zsh-syntax-highlighting
@@ -17,3 +18,4 @@ zsh-completions
 zsh-theme-powerlevel10k
 fish
 network-manager-applet
+papirus-icon-theme
